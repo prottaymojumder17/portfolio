@@ -49,7 +49,12 @@
       "icon": "logo-linkedin",
       "text": "LinkedIn",
       "link": "https://www.linkedin.com/in/prottay-ml/"
-    }
+    },
+{
+  "icon": "folder-open-outline",
+  "text": "Google Drive",
+  "link": "https://drive.google.com/drive/home"
+}
   ],
 
   "profileSummary": [
